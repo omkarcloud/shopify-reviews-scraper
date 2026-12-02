@@ -97,11 +97,15 @@ def _resolve(link, scope):
         if not product_id:
             raise ShopifyReviewsNotFound(f"{link} is not a product page of a Shopify store")
     elif not facts["apps"]:
-        # A home page that loads its review app late: a product page always names it.
-        first = parsers.first_product_handle(fetch.fetch_store_json(f"{origin}/products.json?limit=1", "product list"))
+        # A home page that loads its review app late: a product page always names it. The store's own
+        # product list, else the first product the home page links to (a headless storefront closes the list).
+        first = (parsers.first_product_handle(fetch.fetch_store_json(f"{origin}/products.json?limit=1", "product list"))
+                 or parsers.product_handle_on_page(html))
         if first:
             more = parsers.parse_store_page(fetch.fetch_store_page(f"{origin}/products/{first}", "product page")[0])
-            facts = {**facts, "apps": more["apps"], "myshopify_domain": facts["myshopify_domain"] or more["myshopify_domain"]}
+            if more["apps"]:
+                # The product page names the shop its review app knows: a home page may name a dev store.
+                facts = {**facts, "apps": more["apps"], "myshopify_domain": more["myshopify_domain"] or facts["myshopify_domain"]}
     if not facts["myshopify_domain"] and not facts["apps"]:
         raise ShopifyReviewsNotFound(f"{host} is not a Shopify store")
     if not facts["apps"] and _is_judge_me_shop(facts["myshopify_domain"], origin):

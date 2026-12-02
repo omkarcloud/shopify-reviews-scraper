@@ -554,3 +554,23 @@ def test_developer_page_counts_every_app():
     assert first["developer"]["app_count"] == 36 and len(first["apps"]) == 24 and first["developer"]["name"] == "Shopify"
     second = appstore.parse_developer(text("appstore_developer_page_2.html"), "shopify")
     assert len(second["apps"]) == 12 and second["apps"][0]["handle"] == "launchpad"
+
+
+def test_store_page_prefers_the_shop_judge_me_names_over_a_dev_store():
+    page = ('<script>window.__B = {"shopifyDomain":"devowala.myshopify.com"}</script>'
+            '<script>jdgm.SHOP_DOMAIN = "owala.myshopify.com"; jdgm.PUBLIC_TOKEN = "abc";</script>')
+    assert parsers.parse_store_page(page)["myshopify_domain"] == "owala.myshopify.com"
+    assert parsers.parse_store_page('{"shopifyDomain":"devowala.myshopify.com"}')["myshopify_domain"] == "devowala.myshopify.com"
+
+
+def test_product_handle_on_page():
+    assert parsers.product_handle_on_page('<a href="/collections/all">x</a><a href="/products/freesip?variant=1">') == "freesip"
+    assert parsers.product_handle_on_page('<a href="https://owalalife.com/en-ca/products/freesip-sway">') == "freesip-sway"
+    assert parsers.product_handle_on_page('<a href="/pages/about">') is None
+    assert parsers.product_handle_on_page(None) is None
+
+
+def test_store_name_in_either_quote_and_order():
+    assert parsers.parse_store_page("<meta property='og:site_name' content='Brooklinen'>")["name"] == "Brooklinen"
+    assert parsers.parse_store_page('<meta content="rhode" property="og:site_name" />')["name"] == "rhode"
+    assert parsers.parse_store_page("<meta property='og:title' content='Luxe Core Sheet Set'>")["product_name"] == "Luxe Core Sheet Set"

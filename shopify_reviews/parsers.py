@@ -130,6 +130,9 @@ def summary(**fields):
 
 _MYSHOPIFY_RE = re.compile(r"\b([a-z0-9][a-z0-9-]*\.myshopify\.com)\b")
 _SHOP_RE = re.compile(r"""Shopify\.shop\s*=\s*["']([a-z0-9][a-z0-9-]*\.myshopify\.com)["']""")
+# The shop Judge.me itself names on the page: a headless storefront may also mention a dev store's domain.
+_JDGM_SHOP_RE = re.compile(r"""jdgm\.SHOP_DOMAIN\s*=\s*["']([a-z0-9][a-z0-9-]*\.myshopify\.com)["']""")
+_PRODUCT_LINK_RE = re.compile(r"""href=["'](?:https?://[^/"']+)?/(?:[a-z]{2}(?:-[a-z]{2})?/)?products/([^/?#"']+)(?=[/?#"'])""", re.I)
 _PRODUCT_ID_RES = (
     re.compile(r'"rid":\s*(\d{6,})'),
     re.compile(r'"product":\s*\{\s*"id":\s*(\d{6,})'),
@@ -151,11 +154,16 @@ _OKENDO_RES = (
 )
 _JUDGE_ME_RE = re.compile(r"jdgm\.|judge\.me|jdgm-", re.I)
 _JUDGE_ME_TOKEN_RE = re.compile(r"""jdgm\.PUBLIC_TOKEN\s*=\s*["']([^"']+)["']|public_token=([A-Za-z0-9_-]{10,})""")
+# A meta tag's attributes come in either order and either quote (Brooklinen writes `content='Brooklinen'`).
 _SHOP_NAME_RES = (
-    re.compile(r'<meta[^>]+property="og:site_name"[^>]+content="([^"]*)"'),
+    re.compile(r"""<meta[^>]+property=["']og:site_name["'][^>]+content=(?:"([^"]*)"|'([^']*)')"""),
+    re.compile(r"""<meta[^>]+content=(?:"([^"]*)"|'([^']*)')[^>]+property=["']og:site_name["']"""),
     re.compile(r'"shop_name"\s*:\s*"([^"]+)"'),
 )
-_OG_TITLE_RE = re.compile(r'<meta[^>]+property="og:title"[^>]+content="([^"]*)"')
+_OG_TITLE_RES = (
+    re.compile(r"""<meta[^>]+property=["']og:title["'][^>]+content=(?:"([^"]*)"|'([^']*)')"""),
+    re.compile(r"""<meta[^>]+content=(?:"([^"]*)"|'([^']*)')[^>]+property=["']og:title["']"""),
+)
 
 
 def _first(patterns, text):
@@ -172,7 +180,7 @@ def parse_store_page(text):
     `apps` lists only the apps whose public id (or, for Judge.me, whose
     widget) is on the page; a page can name several, in the order tried."""
     text = text or ""
-    shop = _first((_SHOP_RE,), text) or _first((_MYSHOPIFY_RE,), text)
+    shop = _first((_JDGM_SHOP_RE, _SHOP_RE), text) or _first((_MYSHOPIFY_RE,), text)
     apps = {}
     okendo = _first(_OKENDO_RES, text)
     if okendo:
@@ -192,7 +200,7 @@ def parse_store_page(text):
         "myshopify_domain": shop,
         "product_id": _first(_PRODUCT_ID_RES, text),
         "name": clean(_first(_SHOP_NAME_RES, text)),
-        "product_name": clean(_first((_OG_TITLE_RE,), text)),
+        "product_name": clean(_first(_OG_TITLE_RES, text)),
         "apps": apps,
     }
 
@@ -202,6 +210,12 @@ def parse_product_js(payload):
     if not isinstance(payload, dict) or not payload.get("id"):
         return None
     return {"id": str(payload["id"]), "name": clean(payload.get("title")), "handle": clean(payload.get("handle"))}
+
+
+def product_handle_on_page(text):
+    """The handle of the first product a page links to (`href="/products/<handle>"`), or None."""
+    m = _PRODUCT_LINK_RE.search(text or "")
+    return html_lib.unescape(m.group(1)) if m else None
 
 
 def first_product_handle(payload):
