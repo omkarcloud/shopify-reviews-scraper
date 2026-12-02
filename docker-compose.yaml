@@ -1,0 +1,12 @@
+services:
+  shopify-reviews-scraper:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      # Optional: Shopify stores, their review apps and the Shopify App Store answer home, office and
+      # cloud connections alike, so leave this unset. Set a datacenter proxy only if your server's
+      # address is ever refused.
+      # - SHOPIFY_REVIEWS_PROXY=http://user:pass@host:port

@@ -1,0 +1,670 @@
+{
+ "areReviewsGrouped": false,
+ "reviews": [
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "ababef41-3d8e-4a28-a816-b56e800178e9",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "Everything arrived very quickly and in perfect condition",
+   "dateCreated": "2026-08-16T02:51:48.000Z",
+   "dateUpdated": "2026-08-16T02:51:48.000Z",
+   "externalProvider": "shopify-shop",
+   "helpfulCount": 0,
+   "isRecommended": true,
+   "languageCode": "en",
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "productVariantName": "Mahogany Comp #3X / Three Bands - Double Wrap Line",
+   "rating": 5,
+   "reviewer": {
+    "displayName": "Gerardo",
+    "vipTierId": "3df6aff3-c14a-4f9e-b881-c35e73bc078d"
+   },
+   "isIncentivized": false,
+   "status": "approved",
+   "title": "5 Stars",
+   "unhelpfulCount": 0,
+   "variantId": "29208786763829"
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "e704bea1-415e-4ca5-a7b3-59efadb8668e",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "This is the easiest, and most durable gun I\u2019ve ever had, if you love hunting the rigs for Snapper, AJ, and Cobia this thing is a beast, or if your wanna throw some bigger bands and a thicker shaft, you can do that and you will have great blue water abilities. I would go ahead and grab the mahogany maintenance kit also but either way you have a life time gun!!\n",
+   "dateCreated": "2026-08-11T19:10:30.631Z",
+   "dateUpdated": "2026-08-11T19:11:15.532Z",
+   "helpfulCount": 0,
+   "isRecommended": true,
+   "languageCode": "en",
+   "media": [
+    {
+     "fullSizeUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/32bbe9fe-a03e-4953-a5bf-9f849951585e.jpg?d=3200x3200",
+     "largeUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/32bbe9fe-a03e-4953-a5bf-9f849951585e.jpg?d=1600x1600",
+     "thumbnailUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/32bbe9fe-a03e-4953-a5bf-9f849951585e.jpg?d=120x120&crop=center",
+     "alt": "A wooden cane or walking stick with a black curved handle, leaning against a beige wall between two white doors with glass panes.",
+     "dynamicKey": "6bb0df74-1573-459b-b312-641b9dac3a97/32bbe9fe-a03e-4953-a5bf-9f849951585e",
+     "largePortraitThumbnailUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/32bbe9fe-a03e-4953-a5bf-9f849951585e.jpg?d=540x720",
+     "streamId": "32bbe9fe-a03e-4953-a5bf-9f849951585e",
+     "type": "image"
+    },
+    {
+     "fullSizeUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/d751643a-b5fa-455e-b845-71c3e48837c1.jpg?d=3200x3200",
+     "largeUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/d751643a-b5fa-455e-b845-71c3e48837c1.jpg?d=1600x1600",
+     "thumbnailUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/d751643a-b5fa-455e-b845-71c3e48837c1.jpg?d=120x120&crop=center",
+     "alt": "A wooden cue stick with a black ferrule and red tip leans against a white wall in a narrow hallway between two white doors with glass panes, standing on a tiled floor.",
+     "dynamicKey": "6bb0df74-1573-459b-b312-641b9dac3a97/d751643a-b5fa-455e-b845-71c3e48837c1",
+     "largePortraitThumbnailUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/d751643a-b5fa-455e-b845-71c3e48837c1.jpg?d=540x720",
+     "streamId": "d751643a-b5fa-455e-b845-71c3e48837c1",
+     "type": "image"
+    }
+   ],
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "rating": 5,
+   "reply": {
+    "body": "<p>Hi Cooper - Thanks for sharing your experience and feedback with our Competitor 3. That&#39;s a solid choice for some versatility. Here&#39;s to many more successful dives!</p>",
+    "dateCreated": "2026-08-17T20:23:04.866Z",
+    "avatarUrl": "https://dov7r31oq5dkj.cloudfront.net/6bb0df74-1573-459b-b312-641b9dac3a97/71632cd9-ef0e-4340-9a90-2174e9e782b8",
+    "title": "RIFFE Web Store"
+   },
+   "reviewer": {
+    "avatarUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/3db71721-7947-4817-b126-3f4a581eb664.jpg?d=160x160&crop=center",
+    "customAvatar": {
+     "dynamicKey": "6bb0df74-1573-459b-b312-641b9dac3a97/3db71721-7947-4817-b126-3f4a581eb664",
+     "streamId": "3db71721-7947-4817-b126-3f4a581eb664"
+    },
+    "displayName": "Cooper W.",
+    "isVerified": false,
+    "vipTierId": "3df6aff3-c14a-4f9e-b881-c35e73bc078d"
+   },
+   "isIncentivized": false,
+   "status": "approved",
+   "title": "Riffs competitor 3 - three band",
+   "unhelpfulCount": 0
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "ea26f551-dc2f-429a-af42-47c58e981b10",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "I\u2019ve been really happy with my RIFFE Competitor. It\u2019s accurate, easy to maneuver, and feels incredibly solid in the water. The trigger is crisp, the build quality is excellent, and it has plenty of power for the reef and kelp diving I do in Southern California. It\u2019s a simple, dependable gun that inspires confidence every time I take it out. Definitely a purchase I\u2019d make again.",
+   "dateCreated": "2026-07-18T03:47:57.137Z",
+   "dateUpdated": "2026-07-18T03:47:57.137Z",
+   "helpfulCount": 0,
+   "isRecommended": true,
+   "languageCode": "en",
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "productVariantName": "Mahogany Comp #3 / Two Bands - Single Wrap Line",
+   "rating": 5,
+   "reply": {
+    "body": "<p>Hi Landon - We are stoked to hear that your Comp 3 is easy to maneuver, solid in the water, dependable, and inspires confidence. All those things continue the excitement we feel about what we do - make dependable, quality products. We appreciate you taking the time to share this and for choosing RIFFE!</p>",
+    "dateCreated": "2026-08-17T21:31:14.210Z",
+    "avatarUrl": "https://dov7r31oq5dkj.cloudfront.net/6bb0df74-1573-459b-b312-641b9dac3a97/71632cd9-ef0e-4340-9a90-2174e9e782b8",
+    "title": "RIFFE Web Store"
+   },
+   "reviewer": {
+    "displayName": "Landon C.",
+    "isVerified": true,
+    "vipTierId": "3df6aff3-c14a-4f9e-b881-c35e73bc078d"
+   },
+   "isIncentivized": true,
+   "status": "approved",
+   "title": "Great  Gun",
+   "unhelpfulCount": 0,
+   "variantId": "25987752833"
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "a4f9e08d-63d6-430f-93a2-b8938e8646d0",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "Awesome piece of kit!",
+   "dateCreated": "2026-06-21T06:15:02.544Z",
+   "dateUpdated": "2026-06-21T06:15:02.544Z",
+   "helpfulCount": 0,
+   "isRecommended": true,
+   "languageCode": "en",
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "productVariantName": "Mahogany Comp #3 / Two Bands - Single Wrap Line",
+   "rating": 5,
+   "reviewer": {
+    "displayName": "Alfred S. J.",
+    "isVerified": true,
+    "vipTierId": "3df6aff3-c14a-4f9e-b881-c35e73bc078d"
+   },
+   "isIncentivized": true,
+   "status": "approved",
+   "title": "Great Gun",
+   "unhelpfulCount": 0,
+   "variantId": "25987752833"
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "d73388d7-c829-4358-a640-319cf5bc9437",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "Love my new Riffe speargun. Incredible quality, shipped fast, and looks amazing. Even for someone new to the sport, you can tell it\u2019s built to last. Can\u2019t wait to put plenty of fish on the stringer \u2014 definitely a lifelong Riffe customer. ",
+   "dateCreated": "2026-03-16T15:13:15.579Z",
+   "dateUpdated": "2026-03-16T15:13:15.579Z",
+   "helpfulCount": 2,
+   "isRecommended": true,
+   "languageCode": "en",
+   "media": [
+    {
+     "fullSizeUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/66f679a9-d689-4dc0-b0b9-3cec2b4cbe5a.jpg?d=3200x3200",
+     "largeUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/66f679a9-d689-4dc0-b0b9-3cec2b4cbe5a.jpg?d=1600x1600",
+     "thumbnailUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/66f679a9-d689-4dc0-b0b9-3cec2b4cbe5a.jpg?d=120x120&crop=center",
+     "alt": "A black and gray dog lying on wooden flooring next to a white couch, with some items scattered on brown paper in the background",
+     "dynamicKey": "6bb0df74-1573-459b-b312-641b9dac3a97/66f679a9-d689-4dc0-b0b9-3cec2b4cbe5a",
+     "largePortraitThumbnailUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/66f679a9-d689-4dc0-b0b9-3cec2b4cbe5a.jpg?d=540x720",
+     "streamId": "66f679a9-d689-4dc0-b0b9-3cec2b4cbe5a",
+     "type": "image"
+    }
+   ],
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "productVariantName": "Mahogany Comp #1 / Two Bands - Single Wrap Line",
+   "rating": 5,
+   "reply": {
+    "body": "<p>Hi Max - We&#39;re stoked to hear you&#39;re loving your new Mahogany Competitor Series speargun! It&#39;s awesome that you can already feel the quality and craftsmanship even as someone new to the sport. Our spearguns are definitely built to last and will serve you well for years to come. Thanks for choosing RIFFE and welcome to the family!</p>",
+    "dateCreated": "2026-03-23T15:17:57.524Z",
+    "avatarUrl": "https://dov7r31oq5dkj.cloudfront.net/6bb0df74-1573-459b-b312-641b9dac3a97/71632cd9-ef0e-4340-9a90-2174e9e782b8",
+    "title": "RIFFE Web Store"
+   },
+   "reviewer": {
+    "displayName": "Max R.",
+    "isVerified": true,
+    "vipTierId": "3df6aff3-c14a-4f9e-b881-c35e73bc078d"
+   },
+   "isIncentivized": true,
+   "status": "approved",
+   "title": "Worth Every Penny ",
+   "unhelpfulCount": 0,
+   "variantId": "25987752577"
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "d6cf584e-6d6c-4eb2-9e13-3238049e1f37",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "I love my Mahogany Competitor spear gun..  The Competitor 3x provides the greatest range and versatility to hunt a wide array of fish species.",
+   "dateCreated": "2025-12-19T20:42:35.412Z",
+   "dateUpdated": "2025-12-19T20:42:35.412Z",
+   "helpfulCount": 0,
+   "isRecommended": true,
+   "languageCode": "en",
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "productVariantName": "Mahogany Comp #3X / Three Bands - Double Wrap Line",
+   "rating": 5,
+   "reviewer": {
+    "displayName": "Stuart W.",
+    "isVerified": true
+   },
+   "isIncentivized": true,
+   "status": "approved",
+   "title": "Best quality for the price speargun for large game fish when hunting mid and open water. ",
+   "unhelpfulCount": 0,
+   "variantId": "29208786763829"
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "a09c4fb0-e1ee-46e9-9a01-9db841cdb5b7",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "Easy to maneuver for a long gun and accurate. Love this gun!",
+   "dateCreated": "2025-12-19T19:01:22.411Z",
+   "dateUpdated": "2025-12-19T19:01:22.411Z",
+   "helpfulCount": 0,
+   "isRecommended": true,
+   "languageCode": "en",
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "productVariantName": "Mahogany Comp #3X / Two Bands - Single Wrap Line",
+   "rating": 5,
+   "reviewer": {
+    "displayName": "Timothy M.",
+    "isVerified": true
+   },
+   "isIncentivized": true,
+   "status": "approved",
+   "title": "Mahogany 3x Speargun",
+   "unhelpfulCount": 0,
+   "variantId": "25987752897"
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "444ad18d-b9d1-45ee-9ccd-3a0d17d57120",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "I have had many Riffe spearguns...Metal Tech M1 and M3, Competitor C1 and C2 Padauk, Riffe Euro 90cm and 110cm, Midhandle Hawaiian and from the Standard series a Baja, all have been very effective and have done the job, that's why I trust these spearguns and that's why I decided to buy this beautiful C3... Riffe is very careful when shipping, everything arrives perfectly well, so I always recommend them. Thank you Riffe for being an excellent brand",
+   "dateCreated": "2025-10-15T21:31:13.455Z",
+   "dateUpdated": "2025-10-15T21:31:13.455Z",
+   "helpfulCount": 0,
+   "isRecommended": true,
+   "languageCode": "en",
+   "media": [
+    {
+     "fullSizeUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/7ce583fe-220a-4f2e-8fc6-ebe0de376224.jpg?d=3200x3200",
+     "largeUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/7ce583fe-220a-4f2e-8fc6-ebe0de376224.jpg?d=1600x1600",
+     "thumbnailUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/7ce583fe-220a-4f2e-8fc6-ebe0de376224.jpg?d=120x120&crop=center",
+     "alt": "A tall cardboard shipping box with multiple shipping labels and a red \"FRAGILE\" sticker, standing upright against a wall",
+     "dynamicKey": "6bb0df74-1573-459b-b312-641b9dac3a97/7ce583fe-220a-4f2e-8fc6-ebe0de376224",
+     "largePortraitThumbnailUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/7ce583fe-220a-4f2e-8fc6-ebe0de376224.jpg?d=540x720",
+     "streamId": "7ce583fe-220a-4f2e-8fc6-ebe0de376224",
+     "type": "image"
+    },
+    {
+     "fullSizeUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/bcdf55aa-13e3-4516-8c9c-235ba8b67203.jpg?d=3200x3200",
+     "largeUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/bcdf55aa-13e3-4516-8c9c-235ba8b67203.jpg?d=1600x1600",
+     "thumbnailUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/bcdf55aa-13e3-4516-8c9c-235ba8b67203.jpg?d=120x120&crop=center",
+     "alt": "An open cardboard box containing crumpled pink and light blue fabric or clothing items, with what appears to be a small wooden block in the corner.",
+     "dynamicKey": "6bb0df74-1573-459b-b312-641b9dac3a97/bcdf55aa-13e3-4516-8c9c-235ba8b67203",
+     "largePortraitThumbnailUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/bcdf55aa-13e3-4516-8c9c-235ba8b67203.jpg?d=540x720",
+     "streamId": "bcdf55aa-13e3-4516-8c9c-235ba8b67203",
+     "type": "image"
+    },
+    {
+     "fullSizeUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/9be097a5-396b-40bc-9316-e201b1258f16.jpg?d=3200x3200",
+     "largeUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/9be097a5-396b-40bc-9316-e201b1258f16.jpg?d=1600x1600",
+     "thumbnailUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/9be097a5-396b-40bc-9316-e201b1258f16.jpg?d=120x120&crop=center",
+     "alt": "A long white bandage or medical wrap laid out on a blue surface, appearing to be used for leg or limb support",
+     "dynamicKey": "6bb0df74-1573-459b-b312-641b9dac3a97/9be097a5-396b-40bc-9316-e201b1258f16",
+     "largePortraitThumbnailUrl": "https://media-dynamic.okendo.io/images/6bb0df74-1573-459b-b312-641b9dac3a97/9be097a5-396b-40bc-9316-e201b1258f16.jpg?d=540x720",
+     "streamId": "9be097a5-396b-40bc-9316-e201b1258f16",
+     "type": "image"
+    }
+   ],
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "productVariantName": "Mahogany Comp #3X / Three Bands - Double Wrap Line",
+   "rating": 5,
+   "reply": {
+    "body": "<p>Hi Juan - First, we want to take a moment to let you know we appreciate your loyalty to the brand, and it&#39;s cool to hear how many RIFFE spearguns you have in your collection. We know each one has some great stories to tell and more memories to make. We also understand that RIFFE spearguns are an investment with great returns over time. Packing them with care is a priority for us to get them to their new owners safely. Thank you for taking the time to share your feedback, and we wish you much success in your spearfishing adventures. </p>",
+    "dateCreated": "2025-10-20T19:11:39.289Z",
+    "avatarUrl": "https://dov7r31oq5dkj.cloudfront.net/6bb0df74-1573-459b-b312-641b9dac3a97/71632cd9-ef0e-4340-9a90-2174e9e782b8",
+    "title": "RIFFE Web Store"
+   },
+   "reviewer": {
+    "displayName": "Juan R. A. B.",
+    "isVerified": true,
+    "vipTierId": "3df6aff3-c14a-4f9e-b881-c35e73bc078d"
+   },
+   "isIncentivized": true,
+   "status": "approved",
+   "title": "Competitor C3",
+   "unhelpfulCount": 0,
+   "variantId": "29208786763829"
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "ae8c39ee-2595-4998-aee9-54c96342d4be",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "Estoy muy feliz con la compra de este producto, excelente Rifle, lo recomiendo",
+   "dateCreated": "2025-08-21T18:43:39.000Z",
+   "dateUpdated": "2025-08-21T18:43:39.000Z",
+   "externalProvider": "shopify-shop",
+   "helpfulCount": 0,
+   "isRecommended": true,
+   "languageCode": "es",
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "productVariantName": "Mahogany Comp #3 / Three Bands - Double Wrap Line",
+   "rating": 5,
+   "reviewer": {
+    "displayName": "Eugenio",
+    "vipTierId": "3df6aff3-c14a-4f9e-b881-c35e73bc078d"
+   },
+   "isIncentivized": false,
+   "status": "approved",
+   "title": "5 Stars",
+   "unhelpfulCount": 0,
+   "variantId": "29208786698293"
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "f440b93a-335c-4947-9c83-00a2632ad57c",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "Great value and shoots straight - perfect for light stuff in the keys",
+   "dateCreated": "2025-08-11T15:26:03.403Z",
+   "dateUpdated": "2025-08-11T15:26:03.403Z",
+   "helpfulCount": 0,
+   "isRecommended": true,
+   "languageCode": "en",
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "productVariantName": "Mahogany Comp #00 / Two Bands - Single Wrap Line",
+   "rating": 5,
+   "reply": {
+    "body": "<p>Hi Jayson - That accuracy and performance for lighter targets is exactly what this speargun was designed for. Thanks for sharing your feedback!</p>",
+    "dateCreated": "2025-08-26T18:43:41.502Z",
+    "avatarUrl": "https://dov7r31oq5dkj.cloudfront.net/6bb0df74-1573-459b-b312-641b9dac3a97/71632cd9-ef0e-4340-9a90-2174e9e782b8",
+    "title": "RIFFE Web Store"
+   },
+   "reviewer": {
+    "displayName": "Jayson C.",
+    "isVerified": true
+   },
+   "isIncentivized": true,
+   "status": "approved",
+   "title": "Loving this gun",
+   "unhelpfulCount": 0,
+   "variantId": "25987531073"
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "4083a000-dcf4-4e45-bfed-6968924064fc",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "I have a harpoon of this same model that measures 1 meter and 16 centimeters. I\u2019d like to know which of these sizes corresponds to that. Thank you!",
+   "dateCreated": "2025-07-23T23:20:11.849Z",
+   "dateUpdated": "2025-07-23T23:20:11.849Z",
+   "helpfulCount": 0,
+   "isRecommended": true,
+   "languageCode": "en",
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "rating": 5,
+   "reply": {
+    "body": "<p>Hi Julio - It sounds like you have the Competitor #2, which measures 45\u201d (114cm). You can also determine which model you have by the serial number located at the rear of the speargun. The first 3 or 4 digits are the month/year the speargun was produced, and the following digits are the specific model. Your serial # should have a &quot;C2&quot; after the month/year. Hope this helps. Feel free to reach out to us at <a href=\"mailto:info@speargun.com\">info@speargun.com</a> with any other questions. </p>",
+    "dateCreated": "2025-07-28T17:39:49.527Z",
+    "avatarUrl": "https://dov7r31oq5dkj.cloudfront.net/6bb0df74-1573-459b-b312-641b9dac3a97/71632cd9-ef0e-4340-9a90-2174e9e782b8",
+    "title": "RIFFE Web Store"
+   },
+   "reviewer": {
+    "displayName": "Julio",
+    "isVerified": false
+   },
+   "isIncentivized": false,
+   "status": "approved",
+   "title": "Lenght help",
+   "unhelpfulCount": 1
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "1b8969cf-854a-4b67-bc19-46cb135d0677",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "I love this gun it has high power without to much recoil, I got this gun a year ago for my 13th birthday and didn't find any fish that it couldn't take down although I do not have a boat so I did not ever go offshore with it, but I believe it could take down almost any fish offshore with the 3 bands. Would recommend ",
+   "dateCreated": "2024-10-30T03:07:31.651Z",
+   "dateUpdated": "2024-10-30T03:07:31.651Z",
+   "helpfulCount": 1,
+   "isRecommended": true,
+   "languageCode": "en",
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "rating": 5,
+   "reviewer": {
+    "avatarUrl": "https://d3g5hqndtiniji.cloudfront.net/images/6bb0df74-1573-459b-b312-641b9dac3a97/c05dc660-2bd5-47d0-af30-9de832c6ba9f.jpg?d=160x160&crop=center",
+    "customAvatar": {
+     "streamId": "c05dc660-2bd5-47d0-af30-9de832c6ba9f",
+     "dynamicKey": "6bb0df74-1573-459b-b312-641b9dac3a97/c05dc660-2bd5-47d0-af30-9de832c6ba9f"
+    },
+    "displayName": "Jude g.",
+    "isVerified": true,
+    "socialConnection": "google",
+    "verifiedStatus": "Verified Reviewer",
+    "vipTierId": "3df6aff3-c14a-4f9e-b881-c35e73bc078d"
+   },
+   "isIncentivized": false,
+   "status": "approved",
+   "title": "This gun is amazing",
+   "unhelpfulCount": 1
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "7f915f4d-8365-4afd-a2e0-4353976f4870",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "Love this gun.  Very quiet.   Well, balanced, and accurate.  ",
+   "dateCreated": "2024-08-19T22:27:29.047Z",
+   "dateUpdated": "2024-08-19T22:27:29.047Z",
+   "helpfulCount": 1,
+   "isRecommended": true,
+   "languageCode": "en",
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "productVariantName": "Mahogany Comp #2X / Two Bands - Single Wrap Line",
+   "rating": 5,
+   "reply": {
+    "body": "<p>Hi Josh - Thank you for your feedback. Here&#39;s to many more memorable hunts powered by your Comp#2X speargun.</p>",
+    "dateCreated": "2024-08-27T16:10:09.709Z",
+    "avatarUrl": "https://dov7r31oq5dkj.cloudfront.net/6bb0df74-1573-459b-b312-641b9dac3a97/71632cd9-ef0e-4340-9a90-2174e9e782b8",
+    "title": "RIFFE Web Store"
+   },
+   "reviewer": {
+    "displayName": "josh h.",
+    "isVerified": true
+   },
+   "isIncentivized": true,
+   "status": "approved",
+   "title": "Great gun",
+   "unhelpfulCount": 0,
+   "variantId": "25987752769"
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "6ec6ca04-1a2c-415d-95a3-3c71a3678183",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "Great speargun, works like it should, already shot 2 bass",
+   "dateCreated": "2024-07-01T02:10:44.059Z",
+   "dateUpdated": "2024-07-01T02:10:44.059Z",
+   "helpfulCount": 0,
+   "isRecommended": true,
+   "languageCode": "en",
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "productVariantName": "Mahogany Comp #00 / Two Bands - Single Wrap Line",
+   "rating": 5,
+   "reviewer": {
+    "displayName": "Tom B.",
+    "isVerified": true
+   },
+   "isIncentivized": true,
+   "status": "approved",
+   "title": "5 stars",
+   "unhelpfulCount": 0,
+   "variantId": "25987531073"
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "511ccb26-e442-4660-80a4-f904555b1988",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "Just upgraded my riffe comp3x which I have had for 25yrs  awesome gun still works well\nSo now have a mahogany  3x beautiful gun I bought from adreno Brisbane  Australia  as live way north in the tropics opposite  the great barrier reef  just love your products great quality I know this gun will last me the rest of my life providing  food for family and friends \nThank you Riffe\nAroha\nCliffy",
+   "dateCreated": "2024-04-11T08:50:37.702Z",
+   "dateUpdated": "2024-04-11T08:50:37.702Z",
+   "helpfulCount": 0,
+   "isRecommended": true,
+   "languageCode": "en",
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "rating": 5,
+   "reply": {
+    "body": "<p>Hi Cliff - These are the types of reviews we make spearguns for! They are built to last. Thank you for sharing your experience and wishing you the best with your new speargun in paradise! </p>",
+    "dateCreated": "2024-04-15T20:58:15.992Z",
+    "avatarUrl": "https://dov7r31oq5dkj.cloudfront.net/6bb0df74-1573-459b-b312-641b9dac3a97/71632cd9-ef0e-4340-9a90-2174e9e782b8",
+    "title": "RIFFE Web Store"
+   },
+   "reviewer": {
+    "displayName": "Cliff k.",
+    "isVerified": true,
+    "verifiedStatus": "Verified Reviewer"
+   },
+   "isIncentivized": false,
+   "status": "approved",
+   "title": "Comp3x",
+   "unhelpfulCount": 0
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "b7a47520-a7fb-44c1-ae86-4e3030b9389a",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "A must have for spearfishing",
+   "dateCreated": "2023-12-05T20:59:04.030Z",
+   "dateUpdated": "2023-12-05T20:59:04.030Z",
+   "helpfulCount": 0,
+   "isRecommended": true,
+   "languageCode": "en",
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "productVariantName": "Mahogany Comp #3X / Two Bands - Single Wrap Line",
+   "rating": 5,
+   "reviewer": {
+    "displayName": "Jesse W.",
+    "isVerified": true
+   },
+   "isIncentivized": true,
+   "status": "approved",
+   "title": "Jesse ",
+   "unhelpfulCount": 1,
+   "variantId": "25987752897"
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "6a225176-2d3c-479d-9a98-a4352bce2f27",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "This beautiful gun is a gift for my son... I am sure he will cherish it for years, just as I have the gun my father gave me. Cheers, Alfredo T.",
+   "dateCreated": "2023-09-05T15:40:06.791Z",
+   "dateUpdated": "2023-09-05T15:40:06.791Z",
+   "helpfulCount": 2,
+   "isRecommended": true,
+   "languageCode": "en",
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "productVariantName": "Mahogany Comp #1 / Two Bands - Single Wrap Line",
+   "rating": 5,
+   "reply": {
+    "body": "<p>So happy to hear. Our spearguns are made to last bring years of memories and meals. We are sure he will be stoked on this thoughtful and practical gift!</p>",
+    "dateCreated": "2023-09-05T17:33:28.438Z",
+    "avatarUrl": "https://dov7r31oq5dkj.cloudfront.net/6bb0df74-1573-459b-b312-641b9dac3a97/71632cd9-ef0e-4340-9a90-2174e9e782b8",
+    "title": "RIFFE Web Store"
+   },
+   "reviewer": {
+    "displayName": "Alfredo T.",
+    "isVerified": true
+   },
+   "isIncentivized": true,
+   "status": "approved",
+   "title": "legacy gun",
+   "unhelpfulCount": 0,
+   "variantId": "25987752577"
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "17fbc3fc-99a4-4593-b44c-9b5512de10b0",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "This simple gun is no-frills quality that you expect from a legacy brand like Riffe. I\u2019m not one to usually leave reviews but the value I\u2019ve found in this gun has converted me to a life-long Riffe loyalist. The Competition may be Riffe\u2019s \u201centry-level\u201d model but it\u2019s a huge step up from the pop out aluminum guns made by the big brands.",
+   "dateCreated": "2023-08-18T10:54:48.966Z",
+   "dateUpdated": "2023-08-18T10:54:48.966Z",
+   "helpfulCount": 1,
+   "isRecommended": true,
+   "languageCode": "en",
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "productVariantName": "Mahogany Comp #3 / Two Bands - Single Wrap Line",
+   "rating": 5,
+   "reviewer": {
+    "displayName": "Capt C.",
+    "isVerified": true,
+    "vipTierId": "3df6aff3-c14a-4f9e-b881-c35e73bc078d"
+   },
+   "isIncentivized": true,
+   "status": "approved",
+   "title": "Quality, accuracy, & heritage",
+   "unhelpfulCount": 0,
+   "variantId": "25987752833"
+  },
+  {
+   "subscriberId": "6bb0df74-1573-459b-b312-641b9dac3a97",
+   "reviewId": "fdce56b9-8c7d-4053-bc71-585e779feac0",
+   "subscriberId_productId": "6bb0df74-1573-459b-b312-641b9dac3a97:shopify-7943897985",
+   "productId": "shopify-7943897985",
+   "body": "Would highly recommend to anyone.",
+   "dateCreated": "2023-07-11T17:14:45.519Z",
+   "dateUpdated": "2023-07-11T17:14:45.519Z",
+   "helpfulCount": 0,
+   "isRecommended": true,
+   "languageCode": "en",
+   "productHandle": "mahogany-competition-series-riffe-spearfishing-speargun",
+   "productImageUrl": "https://cdn.shopify.com/s/files/1/1315/4801/products/Mahogany_x280.gif?v=1525113393",
+   "productName": "Mahogany Competitor Series",
+   "productUrl": "//speargun.com/products/mahogany-competition-series-riffe-spearfishing-speargun",
+   "productVariantName": "Mahogany Comp #3X / Two Bands - Single Wrap Line",
+   "rating": 5,
+   "reviewer": {
+    "displayName": "Jareth W.",
+    "isVerified": true
+   },
+   "isIncentivized": true,
+   "status": "approved",
+   "title": "5 star",
+   "unhelpfulCount": 0,
+   "variantId": "25987752897"
+  }
+ ],
+ "loyaltyContext": {
+  "vipTiers": {
+   "3df6aff3-c14a-4f9e-b881-c35e73bc078d": {
+    "name": "Legend",
+    "style": {
+     "badge": {
+      "icon": "award-simple",
+      "type": "framed",
+      "color": "#4E34E0",
+      "frame": {
+       "type": "bronze"
+      },
+      "svgUrl": "https://d3hw6dc1ow8pp2.cloudfront.net/loyalty/vip/vipTierBadge-4E34E0-award-simple-bronze.svg"
+     }
+    }
+   }
+  }
+ }
+}
